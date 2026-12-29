@@ -91,3 +91,9 @@ Projenin gerçek kurulum, kullanım ve test komutları özgün README içeriğin
 
 ---
 
+---
+
+<p align="center">
+  <em>“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”</em><br>
+  <sub>— Bediüzzaman Said Nursî</sub>
+</p>
